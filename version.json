@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 4,
-  "latestVersionName": "1.1.2",
+  "latestVersionCode": 5,
+  "latestVersionName": "1.1.3",
   "updateUrl": "https://web-page-pulmocare.vercel.app/",
-  "releaseNotes": "Security hardening: removed 9 unused permissions, disabled auto-backup, hardened update URL & PDF export, and improved stability."
+  "releaseNotes": "Removed SEND_SMS and READ_PHONE_STATE permissions by switching SOS to a pre-filled SMS composer so the patient can tap Send directly without Play Protect sideload blocks."
 }
