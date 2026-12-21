@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 3,
-  "latestVersionName": "1.1.1",
+  "latestVersionCode": 4,
+  "latestVersionName": "1.1.2",
   "updateUrl": "https://web-page-pulmocare.vercel.app/",
-  "releaseNotes": "Real Android medication alarm with custom ringtone, SOS SMS fix, modern UI refresh, Inhaler Hub on Home, evening check-in popup, notification logo & vibration, and appointment booking fixes."
+  "releaseNotes": "Security hardening: removed 9 unused permissions, disabled auto-backup, hardened update URL & PDF export, and improved stability."
 }
