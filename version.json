@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "1.1.4",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.1.5",
   "updateUrl": "https://web-page-pulmocare.vercel.app/",
-  "releaseNotes": "Upgraded to real Android AlarmManager with Taken & Snooze, fixed SOS GPS location + auto-112 after SMS, red missed medication pins, new bottom bar with centered SOS, and real hardware Step Counter with D/W/M/6M/Y tracker & Highlights."
+  "releaseNotes": "Removed SEND_SMS for Play Protect compliance (SOS opens pre-filled written SMS with real GPS Google Maps link + auto-112 after returning), enhanced UI colors, and redesigned Emergency Assistance screen."
 }
